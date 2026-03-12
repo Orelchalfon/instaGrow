@@ -79,7 +79,7 @@ const PricingCard = ({
       {/* Glow effect for highlighted */}
       {plan.highlighted && (
         <>
-          <div className="absolute -inset-px rounded-2xl bg-gradient-to-b from-primary/40 via-primary/10 to-transparent -z-10 blur-sm" />
+          <div className="absolute -inset-px rounded-2xl bg-linear-to-b from-primary/40 via-primary/10 to-transparent -z-10 blur-sm" />
           <div className="absolute -top-3 left-1/2 -translate-x-1/2 flex items-center gap-1 px-3 py-1 rounded-full bg-primary text-primary-foreground text-xs font-bold">
             <Star size={12} fill="currentColor" />
             {plan.badgeKey ? t(plan.badgeKey) : null}
@@ -115,7 +115,7 @@ const PricingCard = ({
       </ul>
 
       <button
-        className={`w-full h-12 rounded-lg font-semibold text-sm transition-all ${
+        className={`w-full h-12 rounded-lg font-semibold text-sm transition-all  ${
           plan.highlighted
             ? "bg-primary text-primary-foreground hover:opacity-90 shadow-lg shadow-primary/25"
             : "border border-border hover:bg-muted text-foreground"

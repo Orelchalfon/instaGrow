@@ -1,5 +1,4 @@
 @import "tailwindcss";
-
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
@@ -113,4 +112,5 @@
     @apply bg-background text-foreground font-sans;
     letter-spacing: var(--tracking-normal);
   }
+  button{@apply cursor-pointer;}
 }

@@ -1,0 +1,193 @@
+{
+  "navbar": {
+    "brand": {
+      "insta": "Insta",
+      "grow": "Grow"
+    },
+    "links": {
+      "features": "Features",
+      "how_it_works": "How it works",
+      "pricing": "Pricing"
+    },
+    "cta": {
+      "get_started": "Get started"
+    },
+    "mobile": {
+      "cta": {
+        "get_started": "Get started"
+      }
+    }
+  },
+  "hero": {
+    "badge": {
+      "instagram_automation_done_for_you": "Instagram automation, done for you"
+    },
+    "title": {
+      "turn_your_instagram": "Turn your Instagram DMs into",
+      "lead_machine_prefix": "a",
+      "lead_machine": "fully automated lead machine"
+    },
+    "description": {
+      "main": "We build and run a conversion-optimized DM funnel that captures, qualifies, and routes every lead into your CRM—so you can focus on closing deals, not chasing DMs."
+    },
+    "buttons": {
+      "choose_your_plan": "Choose your plan",
+      "how_it_works": "See how it works"
+    }
+  },
+  "features": {
+    "section": {
+      "badge": "Why it works",
+      "title": "Everything you need to turn DMs into pipeline",
+      "subtitle": "A done-for-you system that captures, qualifies, and routes every lead into a trackable, testable funnel."
+    },
+    "cards": {
+      "active_lead_capture": {
+        "title": "Always-on lead capture",
+        "description": "Smart flows that instantly engage new followers, story replies, and keyword triggers so no opportunity gets missed."
+      },
+      "smart_filtering": {
+        "title": "Smart lead filtering",
+        "description": "Segment prospects by intent, budget, and fit using dynamic question flows that feel natural—never spammy."
+      },
+      "seamless_crm_sync": {
+        "title": "Seamless CRM sync",
+        "description": "Push every qualified lead straight into your CRM or spreadsheet with clean fields and clear attribution."
+      },
+      "automatic_follow_up": {
+        "title": "Automatic follow-up",
+        "description": "Pre-built sequences that follow up with warm leads, send reminders, and keep conversations moving toward a call or checkout."
+      },
+      "customer_service": {
+        "title": "Done-for-you operations",
+        "description": "We design, build, and maintain the entire funnel for you—from copy and flows to tracking and optimization."
+      }
+    }
+  },
+  "pricing": {
+    "section": {
+      "badge": "Pricing",
+      "title": "Choose the done-for-you plan that fits your pipeline",
+      "subtitle": "Transparent, ROI-focused packages designed for serious creators, agencies, and brands who want Instagram to drive real revenue."
+    },
+    "labels": {
+      "setup": "one-time setup",
+      "per_month": "per month"
+    },
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "description": "Perfect if you’re validating the channel and want a proven DM funnel running without hiring a full-time team.",
+        "features": {
+          "one_instagram_account": "1 Instagram account connected",
+          "basic_lead_capture": "Core DM automation funnel for lead capture",
+          "email_crm_sync": "Export or sync leads to email/CRM",
+          "weekly_reports": "Weekly performance summary",
+          "email_support": "Email support"
+        }
+      },
+      "growth": {
+        "name": "Growth",
+        "description": "For teams that rely on Instagram for steady pipeline and want deeper automation, segmentation, and reporting.",
+        "badge": {
+          "most_popular": "Most popular"
+        },
+        "features": {
+          "up_to_3_instagram_accounts": "Up to 3 Instagram accounts",
+          "advanced_lead_capture_filtering": "Advanced lead capture and intent-based filtering",
+          "full_crm_integration": "Native or custom CRM integration",
+          "auto_follow_up_sequences": "Automated follow-up sequences for warm leads",
+          "bi_weekly_strategy_calls": "Bi‑weekly optimization & strategy calls",
+          "priority_support": "Priority support"
+        }
+      },
+      "elite": {
+        "name": "Elite",
+        "description": "Built for brands and agencies that treat Instagram as a core acquisition channel and need a fully managed growth machine.",
+        "features": {
+          "unlimited_instagram_accounts": "Unlimited Instagram accounts (within fair use)",
+          "ai_powered_smart_filtering": "AI‑powered smart filtering and scoring",
+          "multi_crm_sync": "Multi‑workspace / multi‑CRM routing",
+          "custom_automation_flows": "Custom automation flows and experiments",
+          "dedicated_account_manager": "Dedicated account manager",
+          "priority_support_24_7": "24/7 priority support",
+          "monthly_performance_reviews": "Monthly performance and growth reviews"
+        }
+      }
+    },
+    "cta": {
+      "get_started": "Get started"
+    }
+  },
+  "footer": {
+    "brand": {
+      "insta": "Insta",
+      "grow": "Grow"
+    },
+    "links": {
+      "features": "Features",
+      "pricing": "Pricing",
+      "privacy": "Privacy",
+      "terms": "Terms"
+    },
+    "copyright": "All rights reserved."
+  },
+  "dfy_banner": {
+    "badge": {
+      "done_for_you_promise": "Done‑for‑you, zero hassle"
+    },
+    "title": {
+      "line1": "We don’t sell software.",
+      "line2": "We run the whole Instagram funnel for you."
+    },
+    "subtitle": "Strategy, flows, copy, tagging, integrations, and ongoing optimization—our team handles everything while you and your team stay focused on content and closing.",
+    "inclusions": {
+      "full_account_setup": "Full funnel and account setup",
+      "custom_automation_flows": "Custom automation flows tailored to your offer",
+      "crm_integration_data_pipeline": "CRM integration and data pipeline setup",
+      "monthly_performance_reports": "Monthly performance, experiment, and revenue reports",
+      "dedicated_account_manager": "Dedicated account manager",
+      "priority_support_sla": "Priority support with clear SLAs"
+    }
+  },
+  "toggles": {
+    "language": {
+      "label": "Language",
+      "aria_toggle": "Toggle language"
+    },
+    "theme": {
+      "label": "Theme",
+      "aria_toggle": "Toggle theme"
+    }
+  },
+  "settings": {
+    "button": {
+      "aria_label": "Open settings"
+    }
+  },
+  "ui": {
+    "breadcrumb": {
+      "more": "Show more breadcrumbs"
+    },
+    "sidebar": {
+      "toggle_sidebar": "Toggle sidebar",
+      "aria_toggle_sidebar": "Toggle sidebar visibility",
+      "title_toggle_sidebar": "Toggle sidebar"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "more_pages": "More pages",
+      "aria_go_to_previous": "Go to previous page",
+      "aria_go_to_next": "Go to next page"
+    },
+    "dialog": {
+      "close": "Close dialog"
+    },
+    "carousel": {
+      "previous_slide": "Previous slide",
+      "next_slide": "Next slide"
+    }
+  }
+}
+

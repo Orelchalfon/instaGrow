@@ -1,0 +1,193 @@
+{
+  "navbar": {
+    "brand": {
+      "insta": "Insta",
+      "grow": "Grow"
+    },
+    "links": {
+      "features": "יכולות",
+      "how_it_works": "איך זה עובד",
+      "pricing": "מחירים"
+    },
+    "cta": {
+      "get_started": "להתחיל"
+    },
+    "mobile": {
+      "cta": {
+        "get_started": "להתחיל"
+      }
+    }
+  },
+  "hero": {
+    "badge": {
+      "instagram_automation_done_for_you": "אוטומציה לאינסטגרם, שירות מלא עבורך"
+    },
+    "title": {
+      "turn_your_instagram": "הופכים את האינסטגרם שלך",
+      "lead_machine_prefix": "ל",
+      "lead_machine": "מכונת לידים אוטומטית לחלוטין"
+    },
+    "description": {
+      "main": "אנחנו מקימים ומנהלים עבורך משפך הודעות ישירות שממגנט, מסנן ומנתב כל ליד ל‑CRM שלך — כדי שאתה תתמקד בסגירת עסקאות, לא ברדיפה אחרי הודעות."
+    },
+    "buttons": {
+      "choose_your_plan": "בחירת חבילה",
+      "how_it_works": "לראות איך זה עובד"
+    }
+  },
+  "features": {
+    "section": {
+      "badge": "למה זה עובד",
+      "title": "כל מה שצריך כדי להפוך הודעות לצינור מכירות",
+      "subtitle": "מערכת שירות מלא שלוכדת, מסננת ומנתבת כל ליד למשפך מדיד שאפשר לשפר כל הזמן."
+    },
+    "cards": {
+      "active_lead_capture": {
+        "title": "לכידת לידים 24/7",
+        "description": "זרימות חכמות שמגיבות מיד לעוקבים חדשים, תגובות לסטוריז ומילות מפתח – כך שאף הזדמנות לא נופלת בין הכיסאות."
+      },
+      "smart_filtering": {
+        "title": "סינון לידים חכם",
+        "description": "סגמנטציה לפי כוונה, תקציב והתאמה באמצעות שאלות דינמיות שמרגישות טבעיות ולא ספאמיות."
+      },
+      "seamless_crm_sync": {
+        "title": "סנכרון חלק ל‑CRM",
+        "description": "כל ליד איכותי נכנס אוטומטית ל‑CRM או לגיליון הנתונים עם שדות מסודרים וייחוס ברור."
+      },
+      "automatic_follow_up": {
+        "title": "מעקב אוטומטי אחרי לידים",
+        "description": "סדרות הודעות מוכנות מראש שממשיכות את השיחה, מזכירות ומקדמות את הליד לשיחה או לתשלום."
+      },
+      "customer_service": {
+        "title": "הכול מנוהל בשבילך",
+        "description": "אנחנו מתכננים, בונים ומתחזקים את כל המשפך – קופי, זרימות, תגיות, מעקב ואופטימיזציה."
+      }
+    }
+  },
+  "pricing": {
+    "section": {
+      "badge": "מחירים",
+      "title": "בחר את חבילת השירות שמתאימה לצינור המכירות שלך",
+      "subtitle": "חבילות שקופות וממוקדות תשואה, עבור יוצרים, סוכנויות ומותגים שרוצים שאינסטגרם יניע הכנסות אמיתיות."
+    },
+    "labels": {
+      "setup": "הקמה חד‑פעמית",
+      "per_month": "לחודש"
+    },
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "description": "מתאים כשאתה בודק את הערוץ ורוצה משפך DM מוכח שרץ בלי לגייס צוות מלא.",
+        "features": {
+          "one_instagram_account": "חשבון אינסטגרם אחד מחובר",
+          "basic_lead_capture": "משפך DM בסיסי ללכידת לידים",
+          "email_crm_sync": "ייצוא או סנכרון לידים לאימייל/CRM",
+          "weekly_reports": "סיכום ביצועים שבועי",
+          "email_support": "תמיכת אימייל"
+        }
+      },
+      "growth": {
+        "name": "Growth",
+        "description": "לעסקים שסומכים על אינסטגרם כמקור קבוע ללידים ורוצים אוטומציה עמוקה יותר, סגמנטציה ודוחות.",
+        "badge": {
+          "most_popular": "הנמכרת ביותר"
+        },
+        "features": {
+          "up_to_3_instagram_accounts": "עד 3 חשבונות אינסטגרם",
+          "advanced_lead_capture_filtering": "לכידת לידים מתקדמת וסינון לפי כוונה",
+          "full_crm_integration": "אינטגרציה מלאה ל‑CRM",
+          "auto_follow_up_sequences": "סדרות מעקב אוטומטיות ללידים חמים",
+          "bi_weekly_strategy_calls": "שיחות אסטרטגיה ואופטימיזציה פעמיים בחודש",
+          "priority_support": "תמיכה מועדפת"
+        }
+      },
+      "elite": {
+        "name": "Elite",
+        "description": "למותגים ולסוכנויות שרואות באינסטגרם ערוץ רכישה מרכזי ורוצות מכונת צמיחה מנוהלת מקצה לקצה.",
+        "features": {
+          "unlimited_instagram_accounts": "מספר בלתי מוגבל של חשבונות אינסטגרם (בכפוף לשימוש הוגן)",
+          "ai_powered_smart_filtering": "סינון ודירוג לידים חכם מבוסס AI",
+          "multi_crm_sync": "ניתוב לידים למספר מערכות CRM או וורקספייסים",
+          "custom_automation_flows": "זרימות אוטומציה מותאמות אישית וניסויים",
+          "dedicated_account_manager": "מנהל לקוח צמוד",
+          "priority_support_24_7": "תמיכה מועדפת 24/7",
+          "monthly_performance_reviews": "סקירות ביצועים וצמיחה חודשיות"
+        }
+      }
+    },
+    "cta": {
+      "get_started": "להתחיל"
+    }
+  },
+  "footer": {
+    "brand": {
+      "insta": "Insta",
+      "grow": "Grow"
+    },
+    "links": {
+      "features": "יכולות",
+      "pricing": "מחירים",
+      "privacy": "פרטיות",
+      "terms": "תנאים"
+    },
+    "copyright": "כל הזכויות שמורות."
+  },
+  "dfy_banner": {
+    "badge": {
+      "done_for_you_promise": "שירות מלא, בלי כאב ראש"
+    },
+    "title": {
+      "line1": "אנחנו לא מוכרים תוכנה.",
+      "line2": "אנחנו מנהלים עבורך את כל המשפך באינסטגרם."
+    },
+    "subtitle": "אסטרטגיה, זרימות, קופי, תגיות, אינטגרציות ואופטימיזציה שוטפת – הצוות שלנו מטפל בהכול בזמן שאתה מתמקד בתוכן ובסגירת עסקאות.",
+    "inclusions": {
+      "full_account_setup": "הקמה מלאה של החשבון והמשפך",
+      "custom_automation_flows": "זרימות אוטומציה מותאמות לעסק ולהצעה שלך",
+      "crm_integration_data_pipeline": "חיבור ל‑CRM והקמת תשתית נתונים",
+      "monthly_performance_reports": "דוחות ביצועים, ניסויים והכנסות חודשיים",
+      "dedicated_account_manager": "מנהל לקוח צמוד",
+      "priority_support_sla": "תמיכה מועדפת עם זמני תגובה ברורים"
+    }
+  },
+  "toggles": {
+    "language": {
+      "label": "שפה",
+      "aria_toggle": "החלפת שפה"
+    },
+    "theme": {
+      "label": "מצב תצוגה",
+      "aria_toggle": "החלפת מצב תצוגה"
+    }
+  },
+  "settings": {
+    "button": {
+      "aria_label": "פתיחת הגדרות"
+    }
+  },
+  "ui": {
+    "breadcrumb": {
+      "more": "הצגת עוד נתיב ניווט"
+    },
+    "sidebar": {
+      "toggle_sidebar": "החלפת מצב סרגל הצד",
+      "aria_toggle_sidebar": "החלפת נראות סרגל הצד",
+      "title_toggle_sidebar": "החלפת סרגל הצד"
+    },
+    "pagination": {
+      "previous": "הקודם",
+      "next": "הבא",
+      "more_pages": "עמודים נוספים",
+      "aria_go_to_previous": "מעבר לעמוד הקודם",
+      "aria_go_to_next": "מעבר לעמוד הבא"
+    },
+    "dialog": {
+      "close": "סגירת חלון"
+    },
+    "carousel": {
+      "previous_slide": "שקופית קודמת",
+      "next_slide": "שקופית הבאה"
+    }
+  }
+}
+
