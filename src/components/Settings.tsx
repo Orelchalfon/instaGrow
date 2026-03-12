@@ -32,7 +32,7 @@ const Settings = () => {
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 1, duration: 0.3 }}
         onClick={() => setOpen(!open)}
-        className="h-12 w-12 rounded-full bg-card border border-border shadow-lg flex items-center justify-center hover:scale-110 transition-transform"
+        className="h-12 w-12 rounded-full bg-card border border-border shadow-lg flex items-center justify-center hover:scale-110 transition-transform cursor-pointer"
         aria-label={t("settings.button.aria_label")}
       >
         <AnimatePresence mode="wait">

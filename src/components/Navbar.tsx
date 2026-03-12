@@ -10,7 +10,8 @@ const navLinks = [
 ];
 
 const Navbar = () => {
-  const { t } = useLanguage();
+  const { t ,language} = useLanguage();
+  const isHebrew = language === "he";
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const scrollTo = (href: string) => {
@@ -22,7 +23,7 @@ const Navbar = () => {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-xl border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+        <div dir={"ltr"} className="flex items-center justify-between h-16 ltr:flex-row-reverse rtl:flex-row ">
           {/* Logo */}
           <a href="#" className="text-xl font-bold tracking-tight">
             <span className="text-primary">{t("navbar.brand.insta")}</span>
@@ -35,7 +36,7 @@ const Navbar = () => {
               <button
                 key={link.href}
                 onClick={() => scrollTo(link.href)}
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
               >
                 {t(link.key)}
               </button>
@@ -52,7 +53,7 @@ const Navbar = () => {
 
           {/* Mobile Menu Toggle */}
           <button
-            className="md:hidden text-foreground"
+            className="md:hidden text-foreground "
             onClick={() => setMobileOpen(!mobileOpen)}
           >
             {mobileOpen ? <X size={24} /> : <Menu size={24} />}
@@ -74,14 +75,14 @@ const Navbar = () => {
                 <button
                   key={link.href}
                   onClick={() => scrollTo(link.href)}
-                  className="text-sm font-medium text-muted-foreground hover:text-foreground text-left rtl:text-right transition-colors py-2"
+                  className="text-sm font-medium text-muted-foreground hover:text-foreground text-left rtl:text-right transition-colors py-2 cursor-pointer"
                 >
                   {t(link.key)}
                 </button>
               ))}
               <button
                 onClick={() => scrollTo("#pricing")}
-                className="mt-2 h-10 px-6 rounded-lg bg-primary text-primary-foreground text-sm font-semibold"
+                className="mt-2 h-10 px-6 rounded-lg bg-primary text-primary-foreground text-sm font-semibold cursor-pointer"
               >
                 {t("navbar.mobile.cta.get_started")}
               </button>

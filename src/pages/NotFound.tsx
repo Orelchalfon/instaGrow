@@ -1,6 +1,6 @@
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
-import { useLanguage } from "@/context/LanguageProvider";
+import { useLanguage } from "../context/LanguageProvider";
 
 const NotFound = () => {
   const location = useLocation();

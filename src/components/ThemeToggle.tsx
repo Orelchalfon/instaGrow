@@ -27,7 +27,7 @@ const ThemeToggle = () => {
       </div>
       <button
         onClick={() => setDark(!dark)}
-        className={`relative w-12 h-7 rounded-full transition-colors ${
+        className={`relative w-12 h-7 rounded-full transition-colors cursor-pointer ${
           dark ? "bg-primary" : "bg-secondary"
         }`}
         aria-label={t("toggles.theme.aria_toggle")}

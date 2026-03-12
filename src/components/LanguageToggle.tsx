@@ -13,7 +13,7 @@ const LanguageToggle = () => {
       </div>
       <button
         onClick={() => setLanguage(isHebrew ? "en" : "he")}
-        className={`relative w-12 h-7 rounded-full transition-colors overflow-hidden ${
+        className={`relative w-12 h-7 rounded-full transition-colors overflow-hidden cursor-pointer ${
           isHebrew ? "bg-primary" : "bg-secondary"
         }`}
         aria-label={t("toggles.language.aria_toggle")}
